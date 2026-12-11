@@ -1,0 +1,52 @@
+.box{
+    background-color:crimson;
+    width:100%;
+    height:60px;
+    border:5px solid black;
+    margin:0;
+    color:white;
+    font-family: 'Courier New', Courier, monospace;
+    text-align:center;
+    font-size:30px;
+    animation-name:changecolor;
+    animation-name:moveElement;
+    animation-duration: 5s;
+    /* animation-delay: 5s; */
+    /* animation-iteration-count: infinite; */
+    /* animation-timing-function: ease;
+    animation-timing-function: ease-in;
+    animation-timing-function: ease-out;
+    animation-timing-function: linear;
+    animation-timing-function: ease-in-out; */
+    /* animation-timing-function:cubic-bezier();
+    animation-direction: alternate;
+    animation-direction: reverse;
+    animation-direction: alternate-reverse; */
+}
+
+@keyframes changecolor{
+    from{
+        background-color: antiquewhite;
+    }
+    to{
+        background-color: lightblue;
+        border-radius: 50%;
+    }
+}
+
+/* transform - { translateX , translateY , rotate , scale , skew } */
+
+
+@keyframes moveElement{
+    from{
+        transform: translateX(900px) ;
+    }
+    to{
+        transform: translateX(0px) ;
+    }
+}
+
+*{
+    margin:0;
+    padding:0;
+}

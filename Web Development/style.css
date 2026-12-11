@@ -1,0 +1,20 @@
+.box{
+    background-color: antiquewhite;
+    height: 200px;
+    width: 200px;
+    border: 2px solid black;
+    margin: 2rem;
+}
+
+*{
+    background-color: greenyellow;
+}
+
+@media (max-width: 500px){
+    .box{
+        background-color: lightblue;
+    }
+    *{
+        background-color: lightcoral;
+    }
+}
